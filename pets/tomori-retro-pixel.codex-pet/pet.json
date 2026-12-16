@@ -1,0 +1,125 @@
+{
+  "id": "takamatsu-tomori-retro-pixel",
+  "displayName": "高松灯 / Tomori",
+  "description": "16-bit 大颗粒复古像素风高松灯（MyGO!!!!!）：米色开衫与深蓝领结，含待机、左右小跑、害羞挥手、开心小跳、慌张叹气、乖巧等待、认真写歌词本、捧光滑小石头验收共 9 组完整动作。",
+  "spritesheetPath": "spritesheet.webp",
+  "frame": {
+    "width": 192,
+    "height": 208
+  },
+  "fps": 8,
+  "defaultAnimation": "idle",
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 6,
+      "frameDurationsMs": [
+        1200,
+        420,
+        140,
+        140,
+        160,
+        1100
+      ]
+    },
+    "running-right": {
+      "row": 1,
+      "frames": 8,
+      "frameDurationsMs": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ]
+    },
+    "running-left": {
+      "row": 2,
+      "frames": 8,
+      "frameDurationsMs": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ]
+    },
+    "waving": {
+      "row": 3,
+      "frames": 4,
+      "frameDurationsMs": [
+        180,
+        220,
+        220,
+        220
+      ]
+    },
+    "jumping": {
+      "row": 4,
+      "frames": 5,
+      "frameDurationsMs": [
+        120,
+        130,
+        190,
+        130,
+        200
+      ]
+    },
+    "failed": {
+      "row": 5,
+      "frames": 8,
+      "frameDurationsMs": [
+        180,
+        200,
+        240,
+        240,
+        240,
+        220,
+        180,
+        260
+      ]
+    },
+    "waiting": {
+      "row": 6,
+      "frames": 6,
+      "frameDurationsMs": [
+        320,
+        220,
+        260,
+        260,
+        240,
+        320
+      ]
+    },
+    "running": {
+      "row": 7,
+      "frames": 6,
+      "frameDurationsMs": [
+        160,
+        150,
+        150,
+        180,
+        150,
+        200
+      ]
+    },
+    "review": {
+      "row": 8,
+      "frames": 6,
+      "frameDurationsMs": [
+        320,
+        220,
+        340,
+        220,
+        280,
+        320
+      ]
+    }
+  }
+}

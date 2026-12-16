@@ -1,0 +1,20 @@
+{
+  "slug": "example-pet",
+  "pet_id": "example-retro-pixel",
+  "display_name": "Example Character",
+  "description": "True 16-bit retro pixel pet (48x52 logical grid -> 4x nearest-neighbor -> 192x208 cells).",
+  "key_mode": "green",
+  "bundle_dir": "./out/example-retro-pixel.codex-pet",
+  "contact_path": "./out/example_contact_sheet.png",
+  "gif_path": "./out/example_9states_preview.gif",
+  "strips": {
+    "idle": "./raw/idle.png",
+    "running-right": "./raw/running_right.png",
+    "waving": "./raw/waving.png",
+    "jumping": "./raw/jumping.png",
+    "failed": "./raw/failed.png",
+    "waiting": "./raw/waiting.png",
+    "running": "./raw/running.png",
+    "review": "./raw/review.png"
+  }
+}
