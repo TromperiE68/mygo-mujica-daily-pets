@@ -1,0 +1,241 @@
+{
+  "id": "shiina-taki-v04-pixel",
+  "displayName": "椎名立希 / Taki (v0.4 精修像素)",
+  "description": "orca-pet-stage v0.4.0 精修像素版椎名立希（64×70 逻辑点阵 × 3× = 192×210，19 行）：敲双鼓棒忙碌、酷飒点头验收及 10 组扩展工作/情绪/协作动作。",
+  "spritesheetPath": "spritesheet.webp",
+  "frame": {
+    "width": 192,
+    "height": 210
+  },
+  "fps": 8,
+  "defaultAnimation": "idle",
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 6,
+      "frameDurationsMs": [
+        1200,
+        420,
+        140,
+        140,
+        160,
+        1100
+      ]
+    },
+    "running-right": {
+      "row": 1,
+      "frames": 8,
+      "frameDurationsMs": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ]
+    },
+    "running-left": {
+      "row": 2,
+      "frames": 8,
+      "frameDurationsMs": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ]
+    },
+    "waving": {
+      "row": 3,
+      "frames": 4,
+      "frameDurationsMs": [
+        180,
+        220,
+        220,
+        220
+      ]
+    },
+    "jumping": {
+      "row": 4,
+      "frames": 5,
+      "frameDurationsMs": [
+        120,
+        130,
+        190,
+        130,
+        200
+      ]
+    },
+    "failed": {
+      "row": 5,
+      "frames": 8,
+      "frameDurationsMs": [
+        180,
+        200,
+        240,
+        240,
+        240,
+        220,
+        180,
+        260
+      ]
+    },
+    "waiting": {
+      "row": 6,
+      "frames": 6,
+      "frameDurationsMs": [
+        320,
+        220,
+        260,
+        260,
+        240,
+        320
+      ]
+    },
+    "running": {
+      "row": 7,
+      "frames": 6,
+      "frameDurationsMs": [
+        160,
+        150,
+        150,
+        180,
+        150,
+        200
+      ]
+    },
+    "review": {
+      "row": 8,
+      "frames": 6,
+      "frameDurationsMs": [
+        320,
+        220,
+        340,
+        220,
+        280,
+        320
+      ]
+    },
+    "thinking": {
+      "row": 9,
+      "frames": 4,
+      "frameDurationsMs": [
+        380,
+        260,
+        360,
+        260
+      ]
+    },
+    "reading": {
+      "row": 10,
+      "frames": 6,
+      "frameDurationsMs": [
+        320,
+        220,
+        160,
+        320,
+        220,
+        260
+      ]
+    },
+    "coding": {
+      "row": 11,
+      "frames": 6,
+      "frameDurationsMs": [
+        140,
+        140,
+        160,
+        140,
+        140,
+        180
+      ]
+    },
+    "searching": {
+      "row": 12,
+      "frames": 6,
+      "frameDurationsMs": [
+        240,
+        200,
+        260,
+        240,
+        200,
+        260
+      ]
+    },
+    "compacting": {
+      "row": 13,
+      "frames": 6,
+      "frameDurationsMs": [
+        200,
+        180,
+        200,
+        180,
+        200,
+        240
+      ]
+    },
+    "asking": {
+      "row": 14,
+      "frames": 4,
+      "frameDurationsMs": [
+        300,
+        200,
+        300,
+        260
+      ]
+    },
+    "proud": {
+      "row": 15,
+      "frames": 6,
+      "frameDurationsMs": [
+        180,
+        160,
+        220,
+        180,
+        160,
+        320
+      ]
+    },
+    "handoff": {
+      "row": 16,
+      "frames": 6,
+      "frameDurationsMs": [
+        220,
+        180,
+        240,
+        220,
+        180,
+        240
+      ]
+    },
+    "dispatch": {
+      "row": 17,
+      "frames": 6,
+      "frameDurationsMs": [
+        200,
+        160,
+        260,
+        180,
+        180,
+        240
+      ]
+    },
+    "worker_done": {
+      "row": 18,
+      "frames": 6,
+      "frameDurationsMs": [
+        220,
+        180,
+        260,
+        200,
+        200,
+        280
+      ]
+    }
+  }
+}

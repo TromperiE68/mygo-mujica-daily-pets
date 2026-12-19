@@ -1,0 +1,55 @@
+{
+  "slug": "example-v04",
+  "pet_id": "example-character-v04-pixel",
+  "display_name": "Example Character (v0.4 Pixel)",
+  "description": "64x70 logical @ 3x (192x210), 19 rows (113 frames), 56+1 palette.",
+  "key_mode": "green",
+  "target_stand_logical_h": 58,
+  "foot_baseline_logical_y": 67,
+  "palette_colors": 56,
+  "outline_color": [
+    58,
+    36,
+    30,
+    255
+  ],
+  "bundle_dir": "./out/example-v04-pixel.codex-pet",
+  "contact_path": "./out/example_v04_contact_sheet_dark.png",
+  "gif_path": "./out/example_v04_19states_preview.gif",
+  "extended_rows": [
+    "thinking",
+    "reading",
+    "coding",
+    "searching",
+    "compacting",
+    "asking",
+    "proud",
+    "handoff",
+    "dispatch",
+    "worker_done"
+  ],
+  "row_stand_scale_overrides": {
+    "thinking": 66,
+    "asking": 60
+  },
+  "strips": {
+    "idle": "./raw/idle.jpg",
+    "running-right": "./raw/running-right.jpg",
+    "waving": "./raw/waving.jpg",
+    "jumping": "./raw/jumping.jpg",
+    "failed": "./raw/failed.jpg",
+    "waiting": "./raw/waiting.jpg",
+    "running": "./raw/running.jpg",
+    "review": "./raw/review.jpg",
+    "thinking": "./raw/thinking.jpg",
+    "reading": "./raw/reading.jpg",
+    "coding": "./raw/coding.jpg",
+    "searching": "./raw/searching.jpg",
+    "compacting": "./raw/compacting.jpg",
+    "asking": "./raw/asking.jpg",
+    "proud": "./raw/proud.jpg",
+    "handoff": "./raw/handoff.jpg",
+    "dispatch": "./raw/dispatch.jpg",
+    "worker_done": "./raw/worker_done.jpg"
+  }
+}
